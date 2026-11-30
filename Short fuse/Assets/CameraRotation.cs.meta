@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 1071bc68ae38dcf4aac6d8babf002e1a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - playerTransform: {fileID: 5579225572879169300, guid: f0247e97a8834c3409e58322ef61e9e4, type: 3}
+  - controls: {fileID: -5630151704836100654, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
