@@ -18,8 +18,8 @@ public class PlayerMovement : MonoBehaviour
 
         input *= speed * Time.deltaTime;
 
-        currentSpeedX = Mathf.Lerp(currentSpeedX, input.x,Time.deltaTime);
-        currentSpeedY = Mathf.Lerp(currentSpeedY, input.y,Time.deltaTime);
+        currentSpeedX = input.x;
+        currentSpeedY = input.y;
 
         transform.Translate(currentSpeedX, 0, currentSpeedY, Space.Self);
     }

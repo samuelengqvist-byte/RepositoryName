@@ -490,6 +490,10 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8201660265985789446, guid: 343ca84793bb33e41b9d3d0fc515db22, type: 3}
+      propertyPath: smoothness
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 8201660265985789446, guid: 343ca84793bb33e41b9d3d0fc515db22, type: 3}
       propertyPath: rotationSpeed
       value: 0.2
       objectReference: {fileID: 0}
