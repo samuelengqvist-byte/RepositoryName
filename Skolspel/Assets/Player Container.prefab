@@ -81,6 +81,7 @@ MonoBehaviour:
   playerTransform: {fileID: 0}
   controls: {fileID: -5630151704836100654, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   rotationSpeed: 0
+  smoothness: 0
 --- !u!1 &8686240396903180522
 GameObject:
   m_ObjectHideFlags: 0
@@ -93,6 +94,7 @@ GameObject:
   - component: {fileID: 8989172665101257516}
   - component: {fileID: 7456135999003427868}
   - component: {fileID: 5909209222503694717}
+  - component: {fileID: 5716011024905152594}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -186,6 +188,23 @@ MonoBehaviour:
   controls: {fileID: 0}
   speed: 0
   smoothness: 0
+--- !u!114 &5716011024905152594
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8686240396903180522}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8a9fb0f09d1c109419237e9ea9c7754d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorInteraction
+  controls: {fileID: 0}
+  range: 5
+  mask:
+    serializedVersion: 2
+    m_Bits: 64
 --- !u!1 &8939345024989534179
 GameObject:
   m_ObjectHideFlags: 0
