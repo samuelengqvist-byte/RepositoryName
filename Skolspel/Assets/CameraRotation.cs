@@ -24,7 +24,7 @@ public class CameraRotation : MonoBehaviour
         angles.x -= input.y;
         angles.x = Mathf.Clamp(angles.x, 0f, 90f);
 
-        Vector3 cameraRotation = new Vector3(angles.x, angles.y, 0f);
+        Vector3 cameraRotation = new Vector3(angles.x, 0f, 0f);
         Vector3 playerRotation = new Vector3(0f, angles.y, 0f);
 
         transform.localRotation = Quaternion.Euler(cameraRotation);
