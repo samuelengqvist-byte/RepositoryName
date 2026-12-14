@@ -1,9 +1,15 @@
+using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using System.Collections.Generic;
 
 public class GameManager : MonoBehaviour
 {
-    [SerializeField] private InputActionReference input;
+    [SerializeField] private InputActionReference controlsInven;
+    [SerializeField] private InputActionReference controlsInter;
+    [SerializeField] private Interact playerCamera;
+    List<string> inventory = new List<string>();
+
     void Start()
     {
         
@@ -11,9 +17,9 @@ public class GameManager : MonoBehaviour
 
     void Update()
     {
-        if (true)
+        if (playerCamera.wasHit)
         {
-            Debug.Log("interacted");
+          inventory.Add(playerCamera.name);
         }
     }
 }

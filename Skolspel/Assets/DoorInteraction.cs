@@ -7,6 +7,7 @@ public class DoorInteraction : MonoBehaviour
     [SerializeField] private float range;
     [SerializeField] private LayerMask mask;
     [SerializeField] private Transform doorTransform;
+    bool isOpen = false;
     
 
     void Start()
@@ -21,11 +22,19 @@ public class DoorInteraction : MonoBehaviour
         {
             if (hit.transform.CompareTag("button"))
             {
-                Destroy(hit.transform.gameObject);
                 Debug.Log("Träff");
-                float rotation = Mathf.Lerp(doorTransform.rotation.y, 90f, .1f);
-                Vector3 rotate = new Vector3(0f, rotation, 0f);
-                doorTransform.rotation = Quaternion.Euler(rotate);
+                Vector3 open = new Vector3(0f, -90f, 0f);
+                Vector3 close = new Vector3(0f, 0, 0f);
+                if (isOpen == false)
+                {
+                    doorTransform.rotation = Quaternion.Euler(open);
+                    isOpen = true;
+                }
+                else if (isOpen == true)
+                {
+                    doorTransform.rotation = Quaternion.Euler(close);
+                    isOpen = false;
+                }
             }
             else
             {

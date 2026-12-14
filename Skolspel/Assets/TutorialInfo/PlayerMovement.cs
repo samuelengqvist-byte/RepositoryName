@@ -4,10 +4,8 @@ using UnityEngine.InputSystem;
 public class PlayerMovement : MonoBehaviour
 {
     [SerializeField] private InputActionReference controls;
+    [SerializeField] private CharacterController characterController;
     [SerializeField] private float speed;
-    [SerializeField] private float smoothness;
-    private float currentSpeedX = 0f;
-    private float currentSpeedY = 0f;
     void Start()
     {
         
@@ -15,12 +13,8 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         Vector2 input = controls.action.ReadValue<Vector2>();
+        Vector3 move = transform.forward * input.y + transform.right * input.x;
 
-        input *= speed * Time.deltaTime;
-
-        currentSpeedX = Mathf.Lerp(currentSpeedX, input.x, smoothness * Time.deltaTime);
-        currentSpeedY = Mathf.Lerp(currentSpeedY, input.y, smoothness * Time.deltaTime);
-
-        transform.Translate(currentSpeedX, 0, currentSpeedY, Space.Self);
+        characterController.Move(speed * Time.deltaTime * move);
     }
 }

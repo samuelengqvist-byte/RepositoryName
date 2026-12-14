@@ -119,6 +119,20 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!114 &289705458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc1515ab76e54f068e2f2207940fab32, type: 3}
+  m_Name: Player/Interact
+  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
+  m_Asset: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+  m_ActionId: 852140f2-7766-474d-8707-702459ba45f3
 --- !u!1 &410087039
 GameObject:
   m_ObjectHideFlags: 0
@@ -307,7 +321,7 @@ GameObject:
   - component: {fileID: 886544936}
   - component: {fileID: 886544935}
   - component: {fileID: 886544934}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: InteractableObject
   m_TagString: Interactable
   m_Icon: {fileID: 0}
@@ -408,20 +422,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1186511834
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fc1515ab76e54f068e2f2207940fab32, type: 3}
-  m_Name: Player/Interact
-  m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.InputActionReference
-  m_Asset: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  m_ActionId: 852140f2-7766-474d-8707-702459ba45f3
 --- !u!1 &1255995087
 GameObject:
   m_ObjectHideFlags: 0
@@ -466,7 +466,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 162d8a3fbad051d4999c6ebcf16e1b41, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  input: {fileID: 1186511834}
+  controlsInven: {fileID: 0}
+  controlsInter: {fileID: 0}
+  playerCamera: {fileID: 2131225579}
 --- !u!1 &1362801269
 GameObject:
   m_ObjectHideFlags: 0
@@ -578,6 +580,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &2131225579 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7912981536207056105, guid: f0247e97a8834c3409e58322ef61e9e4, type: 3}
+  m_PrefabInstance: {fileID: 1898567552386815887}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1898567552386815887
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -646,6 +653,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 7278148534981649839, guid: f0247e97a8834c3409e58322ef61e9e4, type: 3}
+      propertyPath: controls
+      value: 
+      objectReference: {fileID: 289705458}
     - target: {fileID: 7962358936766202348, guid: f0247e97a8834c3409e58322ef61e9e4, type: 3}
       propertyPath: RotationSpeed
       value: 0.2

@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 811880596916371044}
   m_Layer: 0
-  m_Name: Player Container
+  m_Name: Player Container 3rd Person
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -205,6 +205,7 @@ MonoBehaviour:
   mask:
     serializedVersion: 2
     m_Bits: 64
+  doorTransform: {fileID: 0}
 --- !u!1 &8939345024989534179
 GameObject:
   m_ObjectHideFlags: 0
